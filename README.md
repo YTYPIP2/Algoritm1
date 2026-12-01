@@ -56,26 +56,11 @@
 
 **Рисунок 3: Код файла School.h**
 
-#pragma once
-
-#include <string>
-#include "Classroom.h"
-
-class School {
-private:
-    std::string name;    
-    Classroom classroom; 
-
-public:
-    School(const std::string& schoolName, int roomNumber, int roomCapacity);
-    ~School();
-
-    void print() const;
-};
+![Код файла School.cpp](scr/04_school_cpp.png)
 
 **Рисунок 4: Код файла School.cpp**
 
-![Код файла School.cpp](scr/04_school_cpp.png)
+![Код файла School.cpp](School hp Scr.png)
 
 ### 3.4. Демонстрационная программа main.cpp
 
