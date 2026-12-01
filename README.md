@@ -56,11 +56,11 @@
 
 **Рисунок 3: Код файла School.h**
 
-![Код файла School.cpp](scr/04_school_cpp.png)
+![Код файла School.h](scr/03 school h.png)
 
 **Рисунок 4: Код файла School.cpp**
 
-![Код файла School.h](scr/03 school h.png)
+![Код файла School.cpp](scr/04_school_cpp.png)
 
 ### 3.4. Демонстрационная программа main.cpp
 
