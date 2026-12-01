@@ -56,7 +56,7 @@
 
 **Рисунок 3: Код файла School.h**
 
-![Код файла School.h](scr/03 school h.png)
+![Код файла School.h](scr/03_school_h.png)
 
 **Рисунок 4: Код файла School.cpp**
 
