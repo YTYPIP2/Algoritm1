@@ -60,7 +60,7 @@
 
 **Рисунок 4: Код файла School.cpp**
 
-![Код файла School.cpp](scr/school_cpp_scr.png)
+![Код файла School.cpp](scr/school_hp_Scr.png)
 
 ### 3.4. Демонстрационная программа main.cpp
 
